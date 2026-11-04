@@ -12,7 +12,7 @@ webview在android端的演化可谓*曲折*，2015年google宣布不在支持4.4
 
 目前大致的webview内存处理方式分为两类:
 
-###1.独立的web进程，与主进程隔开
+### 1.独立的web进程，与主进程隔开
 这个方法被运用于类似qq，微信这样的超级app中，这也是解决任何webview内存问题屡试不爽的方法
 对于封装的webactivity，在`manifest.xml`中设置
 ```
@@ -27,7 +27,7 @@ webview在android端的演化可谓*曲折*，2015年google宣布不在支持4.4
 ```
 关闭浏览器后便销毁整个进程，这样一般`95%`的情况下不会造成内存泄漏之类的问题，但这就涉及到[android进程间通讯](http://blog.csdn.net/hitlion2008/article/details/9824009)，比较不方便处理， 优劣参半，也是可选的一个方案.
 
-###2.封装过的webview
+### 2.封装过的webview
 相比系统内置的webview的支持自2005年之后就没有了，而首推google的chrome。 腾讯的x5webview对h5的兼容性与稳定性与安全性逐渐凸显出来，并自成一系, 下面以使用[x5webview](http://x5.tencent.com/)为例做说明:
 
 - 首先使用webview的时候，不在xml里面声明，而是直接代码new个对象，传入application context防止activity引用滥用.
@@ -206,7 +206,7 @@ private static class ComponentCallbacksBehavioralAdjustmentToolIcs {
 }
 ```
 
-#####为方便webactivity的debug
+##### 为方便webactivity的debug
 - 在`application`的`oncreate`里面，我们加入
 ```
 private static void enableStrictMode() {

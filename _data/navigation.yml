@@ -2,8 +2,11 @@
 - title: 首页
   url: /
 
-- title: 关于我
+- title: 文章
+  url: /posts/
+
+- title: 关于
   url: /about/
 
-- title: 工程与作品
+- title: 作品
   url: /me/

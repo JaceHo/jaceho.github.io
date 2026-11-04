@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "Testing Readability with a Bunch of Text"
-description: "A ton of text to test readability."
+description: "主题自带的英文占位示例，不是本人文章。"
+excerpt: "（这是 2016 年这套博客主题自带的英文占位示例，不是本人写作；保留原样只为不改动仓库里的历史文件。）"
 tags: [sample post, readability, test, intro]
 image:
   feature: abstract-6.jpg

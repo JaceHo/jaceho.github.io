@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0f1113" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Jace Ho：写作、工程与产品。页面上的每个数字都能回源。">
 <title>工程与产品</title>
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><div class="wrap"><div class="brand"><a href="index.html">Jace Ho</a></div>
-<nav><a href="index.html">Jace Ho</a><a href="writing.html">写作</a><a href="work.html" class=on>工程与产品</a><a href="evidence.html">出处与口径</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="index.html">Jace Ho</a>
+<nav><a href="index.html">首页</a><a href="writing.html">写作</a><a href="work.html" class=on>工程与产品</a><a href="evidence.html">出处与口径</a></nav></div></header>
 <main class="wrap">
 
 <h1>工程与产品</h1>
@@ -17,7 +21,7 @@
 <p><small>另有大量 fork 仓库是研究用（claude-code / gstack / zeroclaw 一类），不计入自有。</small></p>
 
 <h2>自研运行底座（Gitee 侧 56 个仓库）</h2>
-<p>一台本机跑着他自研的 agent 运行底座：模型网关、工具中枢、定时与长任务执行、跨会话记忆、编排层、运维控制台，
+<p>一台本机跑着自研的 agent 运行底座：模型网关、工具中枢、定时与长任务执行、跨会话记忆、编排层、运维控制台，
 外加一个每 30 秒自检的 watchdog —— 它除了探端口，还探<strong>构建新鲜度</strong>：代码改了、进程还在跑旧构建，
 是最贵的一类“看起来正常”（这套判据曾抓出一个修好两天却没生效的 bug）。</p>
 <table><tr><th>类别</th><th>数量</th></tr><tr><td>产品 / 应用线</td><td class="n">27</td></tr><tr><td>量化 / 交易</td><td class="n">8</td></tr><tr><td>Agent 与运维基建</td><td class="n">12</td></tr><tr><td>个人与敏感</td><td class="n">3</td></tr><tr><td>类别待确认</td><td class="n">1</td></tr></table><p><small>上表是 51 个仓库名的分类计数；仓库名、内部服务名与端口不在本页公开范围内。</small></p>
@@ -36,5 +40,5 @@
 <strong>未经本人确认</strong>，补一次口述即可填平。</div>
 
 </main>
-<footer><div class="wrap">仓库 · 安装包 · 时间线 · 本页由 <code>build.py</code> 从机读清单生成 · 2026-10-26</div></footer>
+<footer><div class="wrap"><span>仓库 · 安装包 · 时间线</span><span>2026</span></div></footer>
 </body></html>

@@ -19,7 +19,7 @@ tags: [线性回归, machine learning , regression, algorithms]
  [ `pandas`](http://pandas.pydata.org/), [`seaborn`](https://github.com/mwaskom/seaborn)以及必要的`线性代数`，`统计学`及`高等数学`的知识。
 [TOC]
 
-###线性回归模型
+### 线性回归模型
 这是最简单的回归模型，也是最general的机器学习算法，也包含了机器学习与回归模型最朴素和使用的思考方法，  它基于一个朴素的假设：输入和输出之间存在简单的线性关系.
 $$
 y = h(\mathbf{x}) = \theta_0 + \theta_1*x_1 + \theta_2*x_1 +  ...\theta_n*x_n = \mathbf{\theta}^T\mathbf{x}
@@ -48,11 +48,11 @@ $$
 $$
 \Rightarrow  min\,{1 \over 2}\sum_{i=1}^{m}(h_\theta(x^{(i)})-y^{(i)})^2 = min\,{J(\theta)}
 $$
-####最小二乘法
+#### 最小二乘法
 对$\mathbf{\theta}$求导得到:
 $$J'(\theta)=X^T(Y-X\theta)=0$$
 $$\Rightarrow \theta = (X^TX)^{-1}X^TY$$
-####梯度下降法
+#### 梯度下降法
 选定learning rate  $\alpha$,对 $\mathbf{\theta}$ 的每个分量求偏导去更新$\theta_j$:
 $$tmp_j=\theta_j-\alpha*{\partial \over \partial\theta_j}J(\theta)$$ 
 其中
@@ -101,9 +101,9 @@ ax.set_xlabel('Measured')
 ax.set_ylabel('Predicted')
 plt.show()
 ```
-####回归的正则化与特征选择
+#### 回归的正则化与特征选择
 为了避免过拟合的问题，使模型更general一些，正则化的理念被提了出来，正则化被用来减小单个$\theta_j$的影响,基本原理是在全局损失函数中加入惩罚函数
-#####Elastic net方法
+##### Elastic net方法
 L1(曼哈顿距离)正则化,也叫Ridge regression， 它将$sum_{i=0}^{n}|\theta_i|$ 作为惩罚函数, 它保留一个$\theta_j$而使其他的应变量趋向于0
 L2(欧几里得距离)正则化,也叫Lasso regression，它将$sum_{i=0}^{n}|\theta_i|^2$作为惩罚函数, 它使得所有的$\theta_j$依存变量拥有相同的影响
 

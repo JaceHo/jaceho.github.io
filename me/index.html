@@ -1,25 +1,35 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0f1113" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Jace Ho：写作、工程与产品。页面上的每个数字都能回源。">
 <title>Jace Ho</title>
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><div class="wrap"><div class="brand"><a href="index.html">Jace Ho</a></div>
-<nav><a href="index.html" class=on>Jace Ho</a><a href="writing.html">写作</a><a href="work.html">工程与产品</a><a href="evidence.html">出处与口径</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="index.html">Jace Ho</a>
+<nav><a href="index.html" class=on>首页</a><a href="writing.html">写作</a><a href="work.html">工程与产品</a><a href="evidence.html">出处与口径</a></nav></div></header>
 <main class="wrap">
 
-<p class="cold">126 篇发布、16 个上架 App、267 + 56 个仓库。<em>不是履历堆砌，是同一个人 15 年的三条线。</em></p>
+<p class="eyebrow">个人站 · 2011 — 2026</p>
 <h1>Jace Ho</h1>
-<p class="sub">北京 · 11 年 Android 与跨平台工程，现在做量化交易与 agent 运行底座。<br>
-本页每个数字都能回源：出处逐条标在 <a href="evidence.html">出处与口径</a>，抓不到的推断直接写明是推断。</p>
+<p class="lede">11 年 Android 与跨平台工程，现在做量化交易与 agent 运行底座。</p>
+<p class="sub">北京。这一页放三样东西：写过的东西、做过的东西、以及每个数字的出处。</p>
+<div class="stats">
+<div class="stat"><b>126</b><span>篇发布</span></div>
+<div class="stat"><b>16</b><span>个上架 App</span></div>
+<div class="stat"><b>323</b><span>个仓库（GitHub 267 · Gitee 56）</span></div>
+<div class="stat"><b>2011 — 2026</b><span>持续写作</span></div>
+</div>
 
 <h2>现在在做什么</h2>
 <div class="grid">
-<div class="card"><b>量化</b>因子、组合、生产回测。原则是先胜后战：一条闭环跑出正收益才扩容，
-不做按期望值的赌。<br><small>Jetson 出特征 → 本机全量走查 → 份额账本决定去留。</small></div>
+<div class="card"><b>量化</b>因子、组合、生产回测。先胜后战：一条闭环跑出正收益才扩容，
+不按期望值下注。<br><small>Jetson 出特征 → 本机全量走查 → 份额账本决定去留。</small></div>
 <div class="card"><b>Agent 运行底座</b>自研的一整套：模型网关、工具中枢、任务调度、跨会话记忆、编排层、运维控制台。
-全部自己写、每天在跑。<br><small>可公开的部分见 <code>AgentMem</code> / <code>CtrlNect</code>。</small></div>
-<div class="card"><b>出海应用</b>Android/Flutter 到 Google Play，2026 年在出的是女性向与图像/短视频赛道。<br>
+全部自己写，每天在跑。<br><small>可公开的部分见 <code>AgentMem</code> / <code>CtrlNect</code>。</small></div>
+<div class="card"><b>出海应用</b>Android / Flutter 上 Google Play，2026 年在做女性向与图像、短视频赛道。<br>
 <small>蒲公英 16 个包，最早的 2019-09。</small></div>
 </div>
 
@@ -41,8 +51,8 @@
 <tr><th>平台</th><th>账号</th><th>昵称</th><th>说明</th></tr>
 <tr><td>GitHub</td><td><code>JaceHo</code></td><td>Jace Ho</td><td>267 仓库（公开 123 / 私有 144）</td></tr><tr><td>Gitee</td><td><code>（可应要求提供）</code></td><td>—</td><td>56 仓库（自研 mesh）</td></tr><tr><td>自建博客</td><td><code>blog.scalingworld.com</code></td><td>—</td><td>62 篇，域名已停，源码在 GitHub</td></tr><tr><td>CSDN</td><td><code>hippoheh</code></td><td>GentleJade</td><td>10 篇 Android/算法</td></tr><tr><td>简书</td><td><code>20e173a0df91</code></td><td>码山打虎</td><td>8 篇 8646 字，与 CSDN 同稿</td></tr><tr><td>公众号</td><td><code>智谈局 (inAIGC)</code></td><td>—</td><td>46 条发布记录 / 12 原创</td></tr><tr><td>蒲公英</td><td><code>Jace Ho</code></td><td>—</td><td>16 个上架包</td></tr>
 </table>
-<div class="note">读法提示：他的文章习惯<strong>先造工具，再写怎么用</strong>（2016 年写 WebView 挖坑，2026 年写 AgentMem）。
-把这个顺序反过来写，就不像他。</div>
+<div class="note">读法提示：这些文章习惯<strong>先造工具，再写怎么用</strong>（2016 年写 WebView，2026 年写 AgentMem）。
+把顺序反过来写，就不像了。</div>
 
 <h2>怎么联系</h2>
 <p>GitHub <a href="https://github.com/JaceHo">JaceHo</a> · Gitee 账号可应要求提供 ·
@@ -51,5 +61,5 @@
 推断与事实分列。</p>
 
 </main>
-<footer><div class="wrap">个人站 · 本页由 <code>build.py</code> 从机读清单生成 · 2026-10-26</div></footer>
+<footer><div class="wrap"><span>个人站</span><span>2026</span></div></footer>
 </body></html>

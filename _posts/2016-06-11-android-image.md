@@ -6,7 +6,7 @@ description: "
 ."
 tags: [图标流量优化, android, 内存]
 ---
-####APP图标的现有问题
+#### APP图标的现有问题
 因为我们应用中大量常用view中出现图标概率很大，正常使用拉取图标较多，对图标的流量问题优化的投入产出比会很高,对于图片的选择和使用就尤为重要。 
 android分段屏幕的物理尺寸如下:
 
@@ -22,14 +22,14 @@ android分段屏幕的物理尺寸如下:
 
 ![](https://jaceho.github.io/assets/img/928566-852eb62c33b7c57d.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-####Android 中的图片预处理
+#### Android 中的图片预处理
 * 对于图标的处理:
 *drable-xdpi:
 Android中对于drawable的定义比较规整，为了更好的适应各种屏幕，我们选择了几种或全部适配范围，其图片大小和像素大小对应关系如下：
 
 ![](https://jaceho.github.io/assets/img/928566-75c1fcc5680cac1f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-####Android 寻找icon的过程
+#### Android 寻找icon的过程
 在Android2.1以及之后，出现了drawable-ldpi、drawable-mdpi、
 drawable-hdpi、drawable-xhdpi、drawable-xxhdpi。在这些文件
 下提供的图片大小最好是3:4:6:8:12。程序在不同的屏幕密度下运行时，会
@@ -40,7 +40,7 @@ drawable-hdpi、drawable-xhdpi、drawable-xxhdpi。在这些文件
 
 ![](https://jaceho.github.io/assets/img/928566-dc82f9534b45f79b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-####Android中图片的加载
+#### Android中图片的加载
 *对于bitmap的加载
 >On Android2.3.2(API level 10) and lower, the backing pixel data for a bitmap is stored in native memory. It is separate from the bitmap itself, which is stored in the Dalvik heap. The pixel data in native memory is not released in a predictable manaer, potentially causing an application to briefly exceed its memory limits and crash. *As of Android 3.0 (API level 11), the pixel data is stored on the Dalvik heap along with the associated bitmap.
 对于bitmap的处理，其canvas的属性有4种，每种占用的内存差别很大

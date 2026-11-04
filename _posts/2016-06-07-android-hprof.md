@@ -13,7 +13,7 @@ tags: [hprof, android, 内存]
 
 下面将通过eclipse mat2，adb等工具的配合使用来找到示例工程中内存泄漏所出现问题的地方
 
-####内存对象实时监测
+#### 内存对象实时监测
 - 安装mat示例程序后，为了观察内存中各个对象的使用情况，运行一下命令:
    ```shell
        while true;  do adb shell dumpsys com.example.jefforeilly.mat ; sleep ;        
@@ -23,14 +23,14 @@ tags: [hprof, android, 内存]
    * 然后我们正常使用应用（包含2次登录登出，打开主页面，打开fragment，关闭fragment）使用后
 ![应用使用后内存使用情况](https://jaceho.github.io/assets/img/928566-1af9f4b59d1217a8.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-####内存泄漏分析
-#####android studio memory dump
+#### 内存泄漏分析
+##### android studio memory dump
 - 遇到这种内存泄漏问题，我们可以先用android studio2的memoery dump功能查看reference tree,选择打开[dominator_tree](https://developer.android.com/studio/profile/am-memory.html)  
 ![C93EE648-089B-449C-9248-A4EAE8D8F2D8.png](https://jaceho.github.io/assets/img/928566-6285d94d0b3aa871.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 其中`activity`是我们最关心的组件之一，应为它们占用的内存较大，也更容易发现，按图所示步骤，第图中四步，我们发现`viewpropertyanimatorcompat listener`没有被释放，这个是我们自己产生的对象，显然有问题。
 
 
-#####eclipse mat分析
+##### eclipse mat分析
 
 - 不过，大多数情况，我们创建的对象可能更多，他们的ref 深度也超出我们可以随意查找的范围，这就需要使用更加请更加专业的分析工具Eclipse Memory Analyzer了，
 在刚才应用的路径*Myapplication/captures*下 首先转换android hporf 格式

@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0f1113" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Jace Ho：写作、工程与产品。页面上的每个数字都能回源。">
 <title>出处与口径</title>
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><div class="wrap"><div class="brand"><a href="index.html">Jace Ho</a></div>
-<nav><a href="index.html">Jace Ho</a><a href="writing.html">写作</a><a href="work.html">工程与产品</a><a href="evidence.html" class=on>出处与口径</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="index.html">Jace Ho</a>
+<nav><a href="index.html">首页</a><a href="writing.html">写作</a><a href="work.html">工程与产品</a><a href="evidence.html" class=on>出处与口径</a></nav></div></header>
 <main class="wrap">
 
 <h1>出处与口径</h1>
@@ -14,7 +18,7 @@
 <h2>数据来源</h2>
 <table>
 <tr><th>面</th><th>取数方式</th><th>时间</th><th>原始文件</th></tr>
-<tr><td>GitHub</td><td><code>api.github.com/users/JaceHo/repos</code>（分页）+ <code>git/trees</code> 取 <code>_posts</code></td><td class="n">2026-10-26</td><td><code>gh-all-300.json</code></td></tr><tr><td>GitHub（口径复算）</td><td><code>gh api --paginate user/repos?affiliation=owner</code> = 267；默认口径含 collaborator/org，是 281，不是他的仓库数</td><td class="n">2026-10-26</td><td><code>gh-owned-live.json</code></td></tr><tr><td>自建博客</td><td>仓库文件树 + contents API 取正文（<code>raw.githubusercontent.com</code> 在本机被代理吞掉）</td><td class="n">2026-10-26</td><td><code>jekyll-full.json</code></td></tr><tr><td>Gitee</td><td>登录态工作台 <code>/dashboard/projects</code>（ego lite）逐仓库根目录，56 个仓库 / 读到 55 个，<code>_posts</code> 命中 0</td><td class="n">2026-10-26</td><td><code>gitee-trees.json</code></td></tr><tr><td>CSDN / 简书</td><td>作者公开页列表抓取（ego lite）</td><td class="n">2026-10-26</td><td><code>inventory.json</code></td></tr><tr><td>公众号列表</td><td>后台首页与内容数据（登录态读取，凭证不落盘）</td><td class="n">2026-10-26</td><td><code>mp-publish.json</code></td></tr><tr><td>公众号正文</td><td>38 篇逐篇取 #js_content：curl 被微信反爬统一返回 18 KB 验证页（38 条尺寸一致），必须走真实浏览器</td><td class="n">2026-10-26</td><td><code>mp-bodies.json</code></td></tr><tr><td>字数口径</td><td>后台“字数”≠正文汉字数（市政分析：后台 5,315 / 正文 1,817 汉字 + 6 表），两值都留，不挑一个说</td><td class="n">2026-10-26</td><td><code>mp-bodies.json</code></td></tr><tr><td>蒲公英</td><td>管理中心应用列表（登录态读取，凭证不落盘）</td><td class="n">2026-10-26</td><td><code>inventory.json</code></td></tr><tr><td>声音指标</td><td>118 篇正文级机读（<strong>按发布计</strong>：博客 62 + 公众号 38 + CSDN 10 + 简书 8）：冒号密度 / 人称 / 表格 / 代码块 / 开篇摘句。去重后唯一文本是 110 —— 简书 8 篇与 CSDN 同稿互贴（8/8 字数差 ±8% 内，实测）。</td><td class="n">2026-10-26</td><td><code>jekyll-full.json + mp-bodies.json + csdn-bodies.json + platform-bodies.json</code></td></tr><tr><td>深口径抽样</td><td>11 篇的额外指标（提问式标题 / 感叹号 / 行话密度 / 段落数 / 首末段），供发布提示词打分用，不是全量</td><td class="n">2026-10-26</td><td><code>voice-ledger.json</code></td></tr>
+<tr><td>GitHub</td><td><code>api.github.com/users/JaceHo/repos</code>（分页）+ <code>git/trees</code> 取 <code>_posts</code></td><td class="n">2026-10-26</td><td><code>gh-all-300.json</code></td></tr><tr><td>GitHub（口径复算）</td><td><code>gh api --paginate user/repos?affiliation=owner</code> = 267；默认口径含 collaborator/org，是 281，不是自有仓库数</td><td class="n">2026-10-26</td><td><code>gh-owned-live.json</code></td></tr><tr><td>自建博客</td><td>仓库文件树 + contents API 取正文（<code>raw.githubusercontent.com</code> 在本机被代理吞掉）</td><td class="n">2026-10-26</td><td><code>jekyll-full.json</code></td></tr><tr><td>Gitee</td><td>登录态工作台 <code>/dashboard/projects</code>（ego lite）逐仓库根目录，56 个仓库 / 读到 55 个，<code>_posts</code> 命中 0</td><td class="n">2026-10-26</td><td><code>gitee-trees.json</code></td></tr><tr><td>CSDN / 简书</td><td>作者公开页列表抓取（ego lite）</td><td class="n">2026-10-26</td><td><code>inventory.json</code></td></tr><tr><td>公众号列表</td><td>后台首页与内容数据（登录态读取，凭证不落盘）</td><td class="n">2026-10-26</td><td><code>mp-publish.json</code></td></tr><tr><td>公众号正文</td><td>38 篇逐篇取 #js_content：curl 被微信反爬统一返回 18 KB 验证页（38 条尺寸一致），必须走真实浏览器</td><td class="n">2026-10-26</td><td><code>mp-bodies.json</code></td></tr><tr><td>字数口径</td><td>后台“字数”≠正文汉字数（市政分析：后台 5,315 / 正文 1,817 汉字 + 6 表），两值都留，不挑一个说</td><td class="n">2026-10-26</td><td><code>mp-bodies.json</code></td></tr><tr><td>蒲公英</td><td>管理中心应用列表（登录态读取，凭证不落盘）</td><td class="n">2026-10-26</td><td><code>inventory.json</code></td></tr><tr><td>声音指标</td><td>118 篇正文级机读（<strong>按发布计</strong>：博客 62 + 公众号 38 + CSDN 10 + 简书 8）：冒号密度 / 人称 / 表格 / 代码块 / 开篇摘句。去重后唯一文本是 110 —— 简书 8 篇与 CSDN 同稿互贴（8/8 字数差 ±8% 内，实测）。</td><td class="n">2026-10-26</td><td><code>jekyll-full.json + mp-bodies.json + csdn-bodies.json + platform-bodies.json</code></td></tr><tr><td>深口径抽样</td><td>11 篇的额外指标（提问式标题 / 感叹号 / 行话密度 / 段落数 / 首末段），供发布提示词打分用，不是全量</td><td class="n">2026-10-26</td><td><code>voice-ledger.json</code></td></tr>
 </table>
 
 <h2>统计口径</h2>
@@ -30,5 +34,5 @@
 数据文件不在本机时页面不会“凭记忆”填空——缺哪块，缺口清单里就写哪块。</p>
 
 </main>
-<footer><div class="wrap">可复算的证据链 · 本页由 <code>build.py</code> 从机读清单生成 · 2026-10-26</div></footer>
+<footer><div class="wrap"><span>可复算的证据链</span><span>2026</span></div></footer>
 </body></html>
