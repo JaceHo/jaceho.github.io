@@ -47,6 +47,36 @@ p{margin:0 0 14px}
 .card:hover{border-color:color-mix(in srgb,var(--accent) 42%,var(--line));transform:translateY(-1px)}
 .card b{display:block;font-size:15px;font-weight:650;margin-bottom:6px}
 .card small{display:block;margin-top:9px;color:var(--mut);font-size:13px;line-height:1.62}
+.card a{text-decoration:none;color:inherit}
+.workgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0 4px}
+.work{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);text-decoration:none;transition:border-color .18s ease,transform .18s ease}
+.work:hover{border-color:color-mix(in srgb,var(--accent) 42%,var(--line));transform:translateY(-1px);
+  text-decoration:none}
+.work b{display:block;font-size:14.5px;font-weight:640;color:var(--ink);margin-bottom:5px}
+.work span{display:block;font-size:13px;line-height:1.62;color:var(--mut)}
+.work em{display:block;margin-top:8px;font-style:normal;font-size:12px;color:var(--faint)}
+.year{font-size:13px;letter-spacing:.14em;color:var(--accent);font-weight:650;margin:38px 0 4px}
+.postlist{list-style:none;padding:0;margin:0}
+.postlist li{padding:15px 0;border-bottom:1px solid var(--line)}
+.postlist a{font-size:16px;font-weight:550;color:var(--ink);text-decoration:none}
+.postlist a:hover{color:var(--accent)}
+.postlist time{display:block;font-size:12.5px;color:var(--faint);font-variant-numeric:tabular-nums;
+  margin-top:3px;letter-spacing:.02em}
+.postlist p{color:var(--mut);font-size:14px;line-height:1.7;margin:5px 0 0;max-width:64ch}
+.plainlist{list-style:none;padding:0;margin:0}
+.plainlist li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.6}
+.plainlist a{color:var(--ink);text-decoration:none}
+.plainlist a:hover{color:var(--accent)}
+.plainlist time{color:var(--faint);font-size:12.5px;margin-right:10px;font-variant-numeric:tabular-nums}
+.cta{display:inline-block;padding:11px 20px;border-radius:10px;background:var(--accent);
+  color:#fff !important;font-size:14.5px;font-weight:550;text-decoration:none}
+@media (prefers-color-scheme:dark){.cta{color:#08110f !important}}
+.cta:hover{opacity:.92;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.links a{border:1px solid var(--line);padding:9px 15px;border-radius:9px;font-size:14px;
+  color:var(--ink);text-decoration:none}
+.links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0 8px;
   border-top:1px solid var(--line)}
 th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
@@ -60,14 +90,13 @@ ul{padding-left:20px;margin:0 0 14px}
 li{margin:5px 0}
 .note{background:var(--accent-soft);border:1px solid var(--line);border-left:3px solid var(--accent);
   border-radius:8px;padding:14px 18px;margin:22px 0;font-size:14px;line-height:1.72}
-.disc{font-size:13px;color:var(--mut);line-height:1.7;border-top:1px solid var(--line);
-  margin-top:38px;padding-top:14px}
 small{color:var(--mut)}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
   background:var(--accent-soft);padding:.1em .36em;border-radius:5px}
 footer{border-top:1px solid var(--line);margin-top:66px;padding:20px 0 44px;
   color:var(--faint);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--faint)}
 @media(max-width:680px){
   .wrap{padding:0 18px}main{padding:38px 18px 8px}
   nav a{padding:5px 8px;font-size:13px}

@@ -4,62 +4,52 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
 <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme:dark)">
-<meta name="description" content="Jace Ho：写作、工程与产品。页面上的每个数字都能回源。">
-<title>Jace Ho</title>
+<meta name="description" content="Jace Ho：写作者，Android 与跨平台工程师。文章、作品与合作方式。">
+<title>Jace Ho · 写代码，也写东西</title>
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><div class="wrap"><a class="brand" href="index.html">Jace Ho</a>
-<nav><a href="index.html" class=on>首页</a><a href="writing.html">写作</a><a href="work.html">工程与产品</a><a href="evidence.html">出处与口径</a></nav></div></header>
+<nav><a href="index.html" class=on>首页</a><a href="writing.html">文章</a><a href="work.html">经历与作品</a><a href="contact.html">合作</a></nav></div></header>
 <main class="wrap">
 
-<p class="eyebrow">个人站 · 2011 — 2026</p>
+<p class="eyebrow">北京 · 2011 — 2026</p>
 <h1>Jace Ho</h1>
-<p class="lede">11 年 Android 与跨平台工程，现在做量化交易与 agent 运行底座。</p>
-<p class="sub">北京。这一页放三样东西：写过的东西、做过的东西、以及每个数字的出处。</p>
+<p class="lede">写代码，也写东西。11 年 Android 与跨平台工程，现在做量化交易与 agent 运行底座。</p>
+<p class="sub">这一页是我的作品与履历。如果你在做产品、需要靠谱的工程落地，或者想聊量化与 agent —— 欢迎联系。</p>
 <div class="stats">
-<div class="stat"><b>126</b><span>篇发布</span></div>
+<div class="stat"><b>126</b><span>篇文章</span></div>
 <div class="stat"><b>16</b><span>个上架 App</span></div>
-<div class="stat"><b>323</b><span>个仓库（GitHub 267 · Gitee 56）</span></div>
-<div class="stat"><b>2011 — 2026</b><span>持续写作</span></div>
+<div class="stat"><b>19</b><span>个开源项目</span></div>
+<div class="stat"><b>2011 — 2026</b><span>写到现在</span></div>
 </div>
 
-<h2>现在在做什么</h2>
+<h2>我在做什么</h2>
 <div class="grid">
-<div class="card"><b>量化</b>因子、组合、生产回测。先胜后战：一条闭环跑出正收益才扩容，
+<div class="card"><b>量化交易</b>因子、组合、生产回测。先胜后战：一条闭环跑出正收益才扩容，
 不按期望值下注。<br><small>Jetson 出特征 → 本机全量走查 → 份额账本决定去留。</small></div>
-<div class="card"><b>Agent 运行底座</b>自研的一整套：模型网关、工具中枢、任务调度、跨会话记忆、编排层、运维控制台。
-全部自己写，每天在跑。<br><small>可公开的部分见 <code>AgentMem</code> / <code>CtrlNect</code>。</small></div>
-<div class="card"><b>出海应用</b>Android / Flutter 上 Google Play，2026 年在做女性向与图像、短视频赛道。<br>
+<div class="card"><b>Agent 运行底座</b>模型网关、工具中枢、任务调度、跨会话记忆、编排层、运维控制台，
+全部自己写，每天在跑。<br><small>可公开的部分见 <code>AgentMem</code> 与 <code>CtrlNect</code>。</small></div>
+<div class="card"><b>出海产品</b>Android / Flutter 从 0 到上架，2026 年在做女性向与图像、短视频赛道。<br>
 <small>蒲公英 16 个包，最早的 2019-09。</small></div>
 </div>
 
-<h2>可核实的量</h2>
-<table>
-<tr><th>维度</th><th>数字</th><th>口径</th></tr>
-<tr><td>写作</td><td class="n">62 + 10 + 8 + 46</td><td>自建博客（2011-12-09 → 2016-06-28，逐篇读完）/ CSDN / 简书 / 公众号发布记录</td></tr>
-<tr><td>最长单篇（早年）</td><td class="n">19,247 字</td><td>《清华梦的诞生》2012-02-18 —— 长文能力 14 年前就有账（正文汉字口径：去标签与内联脚本）</td></tr>
-<tr><td>最高单篇阅读</td><td class="n">1,004</td><td>2025-10-09 的一条 <strong>58 个汉字</strong>的短讯（转发型，不是文章）</td></tr>
-<tr><td>最高单篇阅读（长文）</td><td class="n">198</td><td>《17 号线支线设站诉求分析》2025-08-12：正文 1,817 汉字 + 6 张表（后台计 5,315 字）</td></tr>
-<tr><td>写法与阅读的关系</td><td class="n">线性 ≈0 / 秩 +0.39</td><td>38 篇有阅读数的正文实测：线性 corr(阅读, 冒号) -0.07、表格 -0.04、代码块 +0.02；秩相关 spearman 冒号 +0.39、表格 +0.15、代码 +0.11。线性的 0 是被那条 58 汉字、1,004 阅读的转发短讯压平的 —— <strong>缺口在分发，不在写法</strong>，但不能说「写法与阅读无关」</td></tr>
-<tr><td>代码仓库</td><td class="n">267 + 56</td><td>GitHub <code>JaceHo</code>：公开 123（19 自有 + 104 fork）+ 私有 144；Gitee 56 个已逐名核完</td></tr>
-<tr><td>上架产品</td><td class="n">16</td><td>蒲公英，2019-09 服务无忧 iOS → 2026-10-26 Amora</td></tr>
-<tr><td>连续写作年</td><td class="n">2011 → 2026</td><td>中间两段停笔，见时间线，不粉饰</td></tr>
-</table>
+<h2>代表作品</h2>
+<div class="workgrid">
+<a class="work" href="https://github.com/JaceHo/AgentMem"><b>AgentMem</b><span>Local persistent memory for any AI agent — MCP · LangChain · LangGraph · CrewAI · AutoGen · Claude API. SimpleMem SOTA</span><em>2026-10-02</em></a><a class="work" href="https://github.com/JaceHo/CtrlNect"><b>CtrlNect</b><span>Self-hosted web UI for autonomous AI coding agents — multi-session, real-time streaming, cron scheduler, service manag</span><em>2026-03-08</em></a><a class="work" href="https://github.com/JaceHo/ios2and"><b>ios2and</b><span>Discover Android gold mines hidden in the iOS App Store - automated pipeline to find iOS apps with no Android equivale</span><em>2026-02-11</em></a><a class="work" href="https://github.com/JaceHo/techgen"><b>techgen</b><span>TechGen is a powerful Python library for generating technical diagrams, architecture charts, algorithm flowcharts, and</span><em>2025-10-09</em></a><a class="work" href="https://github.com/JaceHo/three_men"><b>three_men</b><span>成三棋 (Three Men&#x27;s Morris) for AlphaZero</span><em>2025-03-28</em></a><a class="work" href="https://github.com/JaceHo/fincron"><b>fincron</b><span>—</span><em>2025-10-08</em></a>
+</div>
+<p><small>完整清单见 <a href="work.html">经历与作品</a>。</small></p>
 
-<h2>六个署名，一个人</h2>
-<table>
-<tr><th>平台</th><th>账号</th><th>昵称</th><th>说明</th></tr>
-<tr><td>GitHub</td><td><code>JaceHo</code></td><td>Jace Ho</td><td>267 仓库（公开 123 / 私有 144）</td></tr><tr><td>Gitee</td><td><code>（可应要求提供）</code></td><td>—</td><td>56 仓库（自研 mesh）</td></tr><tr><td>自建博客</td><td><code>blog.scalingworld.com</code></td><td>—</td><td>62 篇，域名已停，源码在 GitHub</td></tr><tr><td>CSDN</td><td><code>hippoheh</code></td><td>GentleJade</td><td>10 篇 Android/算法</td></tr><tr><td>简书</td><td><code>20e173a0df91</code></td><td>码山打虎</td><td>8 篇 8646 字，与 CSDN 同稿</td></tr><tr><td>公众号</td><td><code>智谈局 (inAIGC)</code></td><td>—</td><td>46 条发布记录 / 12 原创</td></tr><tr><td>蒲公英</td><td><code>Jace Ho</code></td><td>—</td><td>16 个上架包</td></tr>
-</table>
-<div class="note">读法提示：这些文章习惯<strong>先造工具，再写怎么用</strong>（2016 年写 WebView，2026 年写 AgentMem）。
-把顺序反过来写，就不像了。</div>
-
-<h2>怎么联系</h2>
-<p>GitHub <a href="https://github.com/JaceHo">JaceHo</a> · Gitee 账号可应要求提供 ·
-公众号 智谈局（内容见 <a href="writing.html">写作</a> 页尾）。</p>
-<p class="disc">披露口径：本页不写“精通/资深/丰富”一类无法核实的形容词；所有数字标注统计时间与来源；
-推断与事实分列。</p>
+<h2>合作</h2>
+<p>我能帮上的：Android / Flutter 应用从 0 到上架；量化研究与回测工程；
+agent 工具链与运行底座；把一个想法做成能跑起来的产品。也接设计与前端实现。</p>
+<p>如果你有想做的产品，或者想一起做点东西，直接找我：</p>
+<a class="cta" href="mailto:kimiscircle@gmail.com">发邮件聊聊</a>
+<div class="links">
+<a href="https://github.com/JaceHo">GitHub</a>
+<a href="writing.html">看看我写过什么</a>
+<a href="contact.html">其他联系方式</a>
+</div>
 
 </main>
-<footer><div class="wrap"><span>个人站</span><span>2026</span></div></footer>
+<footer><div class="wrap"><span></span><span><a href="mailto:kimiscircle@gmail.com">kimiscircle@gmail.com</a></span></div></footer>
 </body></html>
