@@ -50,8 +50,11 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 .dl-menuwrapper{display:none !important}
 
 /* ---------- shells ---------- */
-#main{max-width:var(--measure);margin:0 auto;padding:48px 24px 8px}
-.wrap{max-width:var(--measure)}
+/* main.css sets #main's width inside a media query, so a plain override loses
+   to it; both the column and the header block above must share --measure or the
+   page reads as two left edges. */
+#main{max-width:var(--measure) !important;margin:0 auto;padding:36px 24px 8px}
+.wrap{max-width:var(--measure) !important}
 
 /* ---------- index / archive header ---------- */
 #post-index .entry-header,
@@ -64,14 +67,57 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 #post-index .header-title,
 #page .header-title{position:static !important;padding:0 !important;margin:0 0 8px !important}
 #post-index .header-title-wrap{padding:0}
+/* the theme centres a 38px site-title here, duplicating the brand in the nav.
+   The header now carries page.title, left-aligned like everything else. */
+#post-index .entry-header, #page .entry-header{text-align:left !important;padding-top:8px !important}
+/* .entry-header sits OUTSIDE #main, so it needs the same measure or the h1
+   lands flush against the viewport edge. */
+#post-index .header-title, #page .header-title{padding:0 !important;margin:0 !important}
+#post-index .header-title-wrap, #page .header-title-wrap{
+  text-align:left !important;
+  max-width:var(--measure) !important;margin:0 auto !important;padding:0 24px !important;
+}
 #post-index .entry-header h1{
-  font-size:clamp(27px,4vw,38px) !important;line-height:1.16;letter-spacing:-.022em;
+  font-size:clamp(25px,3.2vw,32px) !important;line-height:1.2;letter-spacing:-.022em;
   font-weight:680;margin:0 0 6px;color:var(--ink) !important;
 }
 #post-index .entry-header h2{
-  font-size:15px !important;font-weight:400;color:var(--mut) !important;
-  margin:0 0 34px;letter-spacing:0;
+  font-size:14.5px !important;font-weight:400;color:var(--mut) !important;
+  margin:0 0 10px;letter-spacing:0;line-height:1.6;
 }
+/* single post: the theme centres .header-title and pads the h1 by 20px, which
+   breaks the left edge established by the nav and the body copy. */
+#post .header-title, #page .header-title{text-align:left !important;margin:0 !important}
+#post .header-title-wrap, #page .header-title-wrap{text-align:left !important}
+#post .header-title h1, #post .entry-title{margin:0 0 8px !important;text-align:left !important}
+#post .header-title h2{
+  margin:0 0 4px !important;font-size:12.5px !important;font-weight:400;
+  text-transform:none !important;letter-spacing:.01em;color:var(--mut) !important;
+}
+
+/* ---------- neutralise the 2016 card skin ----------
+   main.css paints white boxes (#post-index article, .entry-content, .read-more,
+   #disqus_thread) and puts text colour on the body. Once the body goes light-on-
+   dark for prefers-color-scheme, those panels stay white and the text inside
+   turns near-invisible. Just recolouring them keeps two competing skins, so drop
+   the skin instead: this site is a flat reading surface, same as /me/. */
+#post-index article{
+  background:none !important;box-shadow:none !important;border-radius:0 !important;
+  padding:0 !important;margin:0 !important;
+}
+#post-index article.hentry{
+  border-top:1px solid var(--line) !important;
+  padding:26px 0 22px !important;
+}
+#post-index article.hentry:first-of-type{border-top:0 !important;padding-top:0 !important}
+#post .entry-content, #page .entry-content,
+#post #disqus_thread, #page #disqus_thread{
+  background:none !important;box-shadow:none !important;
+  padding:0 !important;margin:10px 0 20px !important;
+}
+/* .read-more is the theme's prev/next block on single posts, not our index link
+   (that one is .post-link) — but kill its white panel too. */
+.read-more{background:none !important;box-shadow:none !important;border-top:1px solid var(--line) !important}
 
 /* ---------- post cards on the index ---------- */
 article.hentry{
@@ -87,20 +133,30 @@ article.hentry:first-of-type{border-top:0}
 }
 .entry-title a:hover{color:var(--accent) !important}
 .entry-meta{
-  font-size:12.5px !important;color:var(--mut) !important;margin:0 0 8px;
-  letter-spacing:.01em;text-transform:none;
+  font-size:12.5px !important;color:var(--mut) !important;margin:0 0 8px !important;
+  letter-spacing:.01em;text-transform:none !important;text-align:left !important;
+  display:block !important;
+}
+/* single posts: the theme centres the meta with 50px margins */
+#post .entry-meta, #page .entry-meta{
+  margin:0 0 26px !important;text-align:left !important;
 }
 .entry-meta a{color:var(--mut) !important}
 .entry-meta span{margin-right:10px}
-.entry-reading-time{color:var(--faint) !important;font-size:12px}
+.entry-reading-time{color:var(--faint) !important;font-size:12px;float:none !important}
 .entry-reading-time i{display:none}
 
 /* index shows an excerpt, not the whole article */
-.post-excerpt{color:var(--mut);font-size:15px;line-height:1.75;margin:0 0 8px;max-width:62ch}
-.read-more{font-size:13.5px;font-weight:550}
+.post-excerpt{color:var(--mut);font-size:15px;line-height:1.75;margin:0 0 10px;max-width:62ch}
+.post-link{
+  display:inline-block;font-size:13.5px;font-weight:550;color:var(--accent) !important;
+  padding:0;background:none;box-shadow:none;border:0;
+}
 
 /* ---------- single post ---------- */
-#post article.hentry, #page article.hentry{border-top:0;padding-top:0}
+#post article.hentry, #page article.hentry{
+  border-top:0;padding:0 !important;
+}
 .entry-header{background:none !important;height:auto !important;position:static !important}
 .entry-header .entry-image{display:none}
 .post .entry-title, #post .entry-title{
@@ -112,6 +168,10 @@ article.hentry:first-of-type{border-top:0}
   margin-top:10px;
 }
 .entry-content p{margin:0 0 1.1em}
+/* the theme enlarges the first paragraph as a lede; these archive posts have none */
+.entry-content > p:first-child{
+  font-size:17px !important;line-height:1.88 !important;margin-bottom:1.1em !important;
+}
 .entry-content h2{font-size:21px;font-weight:650;letter-spacing:-.01em;margin:2em 0 .5em;
   padding:0;border:0;display:block}
 .entry-content h3{font-size:17.5px;font-weight:650;margin:1.7em 0 .4em;color:var(--ink)}
@@ -144,8 +204,9 @@ article.hentry:first-of-type{border-top:0}
 /* ---------- archive (/posts/) ---------- */
 #post-index article > h2{
   font-size:13px;letter-spacing:.14em;color:var(--accent) !important;font-weight:650;
-  margin:38px 0 10px;text-transform:none;
+  margin:30px 0 6px;text-transform:none;
 }
+#post-index article:first-of-type > h2{margin-top:4px}
 #post-index ul{list-style:none;padding:0;margin:0}
 #post-index li.entry-title{
   font-size:16px !important;font-weight:400;line-height:1.5;
@@ -175,6 +236,9 @@ article.hentry:first-of-type{border-top:0}
 
 @media(max-width:680px){
   #main{padding:34px 18px 8px}
+  /* ID selectors above outrank a bare .header-title-wrap, so restate them here */
+  #post-index .header-title-wrap, #post .header-title-wrap,
+  #page .header-title-wrap{padding:0 18px !important}
   .nav-wrap{padding:0 18px}
   .entry-content{font-size:16px;line-height:1.8}
   .entry-title{font-size:18.5px !important}
