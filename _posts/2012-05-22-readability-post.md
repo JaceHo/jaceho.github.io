@@ -1,4 +1,5 @@
 ---
+published: false   # theme demo (lorem ipsum), not my writing — keep the file, hide the page
 layout: post
 title: "Testing Readability with a Bunch of Text"
 description: "主题自带的英文占位示例，不是本人文章。"

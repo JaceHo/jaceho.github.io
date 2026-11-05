@@ -1,21 +1,71 @@
 ---
 layout: post-index
-title: 文章
-description: "2011 到 2016 的 62 篇旧文，按时间倒序。"
 comments: false
 ---
 
-{% for post in paginator.posts %}
-<article class="hentry">
-  <header>
-    <div class="entry-meta">
-      <span class="entry-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time></span>
-    </div>
-    <h1 class="entry-title"><a href="{{ site.url }}{{ post.url }}" rel="bookmark">{{ post.title }}</a></h1>
-  </header>
-  <p class="post-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 120 }}</p>
-  <a class="post-link" href="{{ site.url }}{{ post.url }}">阅读全文 →</a>
-</article>
-{% endfor %}
+<section class="hero">
+  <p class="hero-kicker">北京 · 2011 — 2026</p>
+  <h1>写代码，也写东西。</h1>
+  <p class="hero-lede">
+    工程师。11 年 Android 与跨平台工程，现在做量化交易和 agent 运行底座。
+    这个站点是 2011 到 2016 年的写作存档，一共 {{ site.posts.size }} 篇；
+    之后转到公众号「智谈局」继续写。
+  </p>
+  <p class="hero-links">
+    <a class="hero-cta" href="#selected">读精选</a>
+    <a href="{{ site.url }}/posts/">全部文章</a>
+    <a href="{{ site.url }}/me/">作品与经历</a>
+    <a href="mailto:kimiscircle@gmail.com">聊聊合作</a>
+  </p>
+</section>
 
-{% include pagination.html %}
+<section class="sec" id="selected">
+  <h2 class="sec-head">精选</h2>
+  {%- assign gists = "从 hprof 文件出发，用 MAT 把内存泄漏定位到具体的对象|图片为什么吃内存，以及按屏幕尺寸取舍|Android 的多线程与多进程模型，一次讲清楚|WebView 既是天使又是魔鬼：它的演化与代价|重读《机器学习实战》：线性回归到底能做什么|为什么用 Linux：它交给我们的七件武器" | split: "|" -%}
+  {%- assign picks = "/android-hprof/,/android-image/,/android-thread-process/,/android-webview/,/machine-learning-regress/,/linux_7_weapons_detailed/" | split: "," -%}
+  <ol class="picks">
+    {%- for url in picks -%}
+      {%- assign post = site.posts | where: "url", url | first -%}
+      {%- if post %}
+    <li>
+      <a href="{{ site.url }}{{ post.url }}">
+        <b class="pick-title">{{ post.title }}</b>
+        <em class="pick-gist">{{ gists[forloop.index0] }}</em>
+      </a>
+    </li>
+      {%- endif -%}
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="sec">
+  <h2 class="sec-head">按年</h2>
+  {%- assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+  <ul class="years">
+    {%- for year in by_year %}
+    <li><a href="{{ site.url }}/posts/#{{ year.name }}"><b>{{ year.name }}</b>{{ year.items.size }} 篇</a></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="sec">
+  <h2 class="sec-head">现在的方向</h2>
+  <div class="now">
+    <p><b>量化交易</b>因子、组合、生产回测。先胜后战：一条闭环跑出正收益才扩容，不按期望值下注。</p>
+    <p><b>Agent 运行底座</b>模型网关、工具中枢、任务调度、跨会话记忆，全部自己写，每天在跑。</p>
+    <p><b>出海产品</b>Android / Flutter 从 0 到上架，16 个包，最早的一个在 2019-09。</p>
+  </div>
+  <p class="more"><a href="{{ site.url }}/me/work.html">完整清单与时间线 →</a></p>
+</section>
+
+<section class="sec">
+  <h2 class="sec-head">合作</h2>
+  <p class="hero-lede">
+    Android / Flutter 应用从 0 到上架；量化研究与回测工程；agent 工具链与运行底座。
+    如果你有想做的产品，或者想一起做点东西，直接找我。
+  </p>
+  <p class="hero-links">
+    <a class="hero-cta" href="mailto:kimiscircle@gmail.com">kimiscircle@gmail.com</a>
+    <a href="{{ site.url }}/me/contact.html">其他联系方式</a>
+  </p>
+</section>

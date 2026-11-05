@@ -1,14 +1,14 @@
 ---
 layout: post-index
 title: 全部文章
-description: "2011 到 2016 年，一共 62 篇，按年份倒序。"
+description: "2011 到 2016 年，按年份倒序。"
 comments: false
 ---
 
 {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {% for year in by_year %}
 <article>
-  <h2>{{ year.name }}</h2>
+  <h2 id="{{ year.name }}">{{ year.name }}</h2>
   <ul>
     {% for post in year.items %}
     <li class="entry-title"><a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a></li>

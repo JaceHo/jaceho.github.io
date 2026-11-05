@@ -50,10 +50,10 @@ sass:
   style: compressed
 
 # https://github.com/mojombo/jekyll/wiki/Permalinks
-permalink:   /:categories/:title/
+permalink:   /:title/
 
-# Amount of post to show on home page
-paginate: 5
+# No pagination: the home page is a front page, and every post is listed at
+# /posts/ grouped by year, so /page2/.../page13/ no longer exist.
 
 kramdown:
   input: GFM

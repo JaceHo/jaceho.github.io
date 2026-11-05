@@ -244,3 +244,77 @@ article.hentry:first-of-type{border-top:0}
   .entry-title{font-size:18.5px !important}
   .footer-wrapper footer{padding:18px 18px 34px}
 }
+
+/* ---------- front page ----------
+   The root page is not a post list: it is the thing someone lands on when they
+   look the person up. Typography carries it — one size jump, one accent, no
+   cards, no icons. */
+#main:has(.hero){padding-top:20px}
+.hero{padding:14px 0 4px}
+.hero-kicker{
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--faint) !important;margin:0 0 20px;
+}
+.hero h1{
+  font-size:clamp(30px,5.2vw,46px);line-height:1.06;letter-spacing:-.035em;
+  font-weight:700;margin:0 0 20px;color:var(--ink) !important;
+}
+.hero-lede{
+  font-size:16.5px;line-height:1.85;color:var(--mut) !important;
+  margin:0 0 26px;
+}
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:14px;margin:0}
+.hero-links a{color:var(--accent) !important}
+/* .hero-links a outranks a bare .hero-cta, so the filled button must be more
+   specific or its label takes the link colour on a dark pill. */
+.hero-links a.hero-cta{
+  display:inline-block;padding:9px 16px;border-radius:9px;
+  background:var(--ink) !important;color:var(--bg) !important;font-weight:600;
+  text-decoration:none !important;
+}
+.hero-links a.hero-cta:hover{background:var(--accent) !important;color:var(--bg) !important}
+
+.sec{margin:54px 0 0}
+.sec-head{
+  font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--mut) !important;font-weight:600;margin:0 0 4px;
+}
+
+.picks{list-style:none;padding:0;margin:0}
+.picks li + li{border-top:1px solid var(--line)}
+.picks a{display:block;padding:16px 0;text-decoration:none !important}
+.pick-title{display:block;font-size:17px;font-weight:620;letter-spacing:-.012em;color:var(--ink)}
+.picks a:hover .pick-title{color:var(--accent)}
+.pick-gist{display:block;margin-top:4px;font-size:14px;font-style:normal;color:var(--mut);line-height:1.6}
+
+.years{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.years a{
+  display:block;padding:9px 14px;border:1px solid var(--line);border-radius:9px;
+  color:var(--mut) !important;font-size:13.5px;text-decoration:none !important;
+}
+.years a b{color:var(--ink);font-weight:620;font-variant-numeric:tabular-nums;margin-right:8px}
+.years a:hover{border-color:var(--accent)}
+
+.now p{margin:14px 0 0;font-size:15.5px;line-height:1.82;color:var(--mut) !important}
+.now b{color:var(--ink);font-weight:620;margin-right:9px}
+.more{margin:16px 0 0;font-size:14px}
+
+@media(max-width:680px){
+  .hero h1{font-size:clamp(26px,8vw,34px)}
+  .hero-lede{font-size:15.5px}
+  .picks a{padding:14px 0}
+  .pick-title{font-size:16px}
+  .sec{margin:42px 0 0}
+}
+.foot-links{display:inline-flex;gap:16px;margin-left:18px}
+.foot-links a{color:var(--faint) !important}
+.foot-links a:hover{color:var(--mut) !important}
+@media(max-width:680px){
+  .foot-links{display:flex;margin:10px 0 0}
+}
+.foot-links{display:inline-flex;gap:16px;margin-left:18px}
+.foot-links a{color:var(--faint) !important}
+.foot-links a:hover{color:var(--mut) !important}
+@media(max-width:680px){
+  .foot-links{display:flex;margin:10px 0 0}
+}
