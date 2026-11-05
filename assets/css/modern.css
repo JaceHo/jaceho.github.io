@@ -265,6 +265,14 @@ article.hentry:first-of-type{border-top:0}
 }
 .hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:14px;margin:0}
 .hero-links a{color:var(--accent) !important}
+.hero-links a:not(.hero-cta){position:relative}
+.hero-links a:not(.hero-cta)::after{
+  content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;
+  background:currentColor;transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .28s cubic-bezier(.2,.7,.2,1);
+}
+.hero-links a:not(.hero-cta):hover::after,
+.hero-links a:not(.hero-cta):focus-visible::after{transform:scaleX(1)}
 /* .hero-links a outranks a bare .hero-cta, so the filled button must be more
    specific or its label takes the link colour on a dark pill. */
 .hero-links a.hero-cta{
@@ -306,15 +314,79 @@ article.hentry:first-of-type{border-top:0}
   .pick-title{font-size:16px}
   .sec{margin:42px 0 0}
 }
+/* ---------- footer links ---------- */
 .foot-links{display:inline-flex;gap:16px;margin-left:18px}
 .foot-links a{color:var(--faint) !important}
 .foot-links a:hover{color:var(--mut) !important}
 @media(max-width:680px){
   .foot-links{display:flex;margin:10px 0 0}
 }
-.foot-links{display:inline-flex;gap:16px;margin-left:18px}
-.foot-links a{color:var(--faint) !important}
-.foot-links a:hover{color:var(--mut) !important}
+
+/* ---------- motion ----------
+   Everything below is gated on `html.motion`, which site.js only adds when JS
+   runs and the reader has not asked for reduced motion. No class -> static page.
+   Only opacity/transform animate, so it stays on the compositor. */
+.motion #main > section{
+  opacity:0;transform:translateY(12px);
+  transition:opacity .62s cubic-bezier(.2,.7,.2,1),transform .62s cubic-bezier(.2,.7,.2,1);
+}
+.motion #main > section.in{opacity:1;transform:none}
+
+/* a block cursor that only exists while you are looking at the headline:
+   the one loud thing on the page, and you have to find it */
+.hero h1 .caret{
+  display:inline-block;width:.36em;height:.84em;margin-left:.1em;
+  border-radius:2px;background:var(--accent);
+  vertical-align:-.055em;
+  opacity:0;transform:translateX(-5px);
+  transition:opacity .16s ease,transform .16s ease;
+}
+.hero h1:hover .caret{
+  opacity:1;transform:none;
+  animation:caret-blink 1.06s steps(1,end) infinite;
+}
+@keyframes caret-blink{
+  0%,48%{opacity:1}
+  49%,100%{opacity:.06}
+}
+
+/* selected rows: a rule grows out of the left margin, the title steps aside */
+.picks li{position:relative}
+.picks li::before{
+  content:"";position:absolute;left:-15px;top:14px;bottom:14px;width:2px;
+  border-radius:2px;background:var(--accent);
+  transform:scaleY(0);transform-origin:50% 50%;
+  transition:transform .3s cubic-bezier(.2,.7,.2,1);
+}
+.picks li:hover::before,.picks li:focus-within::before{transform:scaleY(1)}
+.picks a{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.picks a:hover,.picks a:focus-visible{transform:translateX(4px)}
+.pick-title{transition:color .18s ease}
+
+/* secondary links: the underline draws in from the left rather than appearing */
+.hero-links a:not(.hero-cta){position:relative}
+.hero-links a:not(.hero-cta)::after{
+  content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;
+  background:currentColor;transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .28s cubic-bezier(.2,.7,.2,1);
+}
+.hero-links a:not(.hero-cta):hover::after,
+.hero-links a:not(.hero-cta):focus-visible::after{transform:scaleX(1)}
+
+/* the primary button lifts a hair; no bounce, no scale theatre */
+.hero-links a.hero-cta{transition:background .2s ease,transform .2s ease}
+.hero-links a.hero-cta:hover{transform:translateY(-1px)}
+
 @media(max-width:680px){
-  .foot-links{display:flex;margin:10px 0 0}
+  .picks li::before{left:-13px;top:12px;bottom:12px}
+}
+
+/* belt and braces: the script already bails, this covers CSS-only readers */
+@media(prefers-reduced-motion:reduce){
+  .motion #main > section{opacity:1 !important;transform:none !important;transition:none !important}
+  .hero h1 .caret{display:none !important}
+  .picks li::before,.picks a,.pick-title,.hero-links a.hero-cta,
+  .hero-links a:not(.hero-cta)::after{transition:none !important}
+  .picks a:hover,.hero-links a.hero-cta:hover{transform:none}
+  .hero-links a:not(.hero-cta)::after{display:none}
 }
