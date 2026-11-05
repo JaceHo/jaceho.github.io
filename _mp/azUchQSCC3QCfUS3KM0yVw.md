@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "数据革命 ×AI 生产力：2025 内容创作的 3 个颠覆性答案"
 date: 2025-09-20
 permalink: /mp/azUchQSCC3QCfUS3KM0yVw/

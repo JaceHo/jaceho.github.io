@@ -1,0 +1,42 @@
+---
+layout: post-index
+title: CSDN
+description: "5 篇只发在 CSDN 的文章，连配图一起搬过来存了一份。"
+comments: false
+show_header: false
+---
+
+<section class="hero">
+  <p class="hero-kicker">CSDN · 2016 — 2023</p>
+  <h1>发在外面的那几篇。<span class="caret" aria-hidden="true"></span></h1>
+  <p class="hero-lede">
+    CSDN 上一共 10 篇，其中 5 篇是 2016 年博客旧文的跨站同步，不在这里重复。
+    剩下 {{ site.csdn | size }} 篇只存在于 CSDN——正文和配图都抓下来了，因为那边的地址随时可能失效。
+  </p>
+  <p class="hero-links">
+    <a class="hero-cta" href="#list">看目录</a>
+    <a href="{{ site.url }}/mp/">公众号 32 篇</a>
+    <a href="{{ site.url }}/me/writing.html">全部平台</a>
+  </p>
+</section>
+
+<section class="sec" id="list">
+  <h2 class="sec-head">按时间倒序</h2>
+  <ul class="picks">
+    {%- assign rows = site.csdn | sort: "date" | reverse -%}
+    {%- for d in rows %}
+    <li><a href="{{ site.url }}{{ d.url }}">
+      <b class="pick-title">{{ d.title }}</b>
+      <em class="pick-gist">{{ d.blocks }} 段 · 原文 blog.csdn.net</em>
+    </a></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="sec">
+  <h2 class="sec-head">关于这份副本</h2>
+  <div class="now">
+    <p>正文、代码块、表格和配图都是从 CSDN 页面上抓的（裸 curl 会被边缘挡成 521，只给壳子不给正文，所以用真实浏览器读）。</p>
+  </div>
+  <p class="more"><a href="{{ site.url }}/me/writing.html">→ 跨平台文章总目（博客 61 · 公众号 46 · CSDN 10 · 简书 8）</a></p>
+</section>

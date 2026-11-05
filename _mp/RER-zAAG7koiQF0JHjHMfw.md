@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "他拿命换了 2 亿营收，我拿命换了体检异常：教培行业的撕裂，比你想的更残忍"
 date: 2026-03-25
 permalink: /mp/RER-zAAG7koiQF0JHjHMfw/

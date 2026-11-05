@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "AI制药:从“工具辅助”到“端到端闭环”的技术学脉络"
 date: 2025-08-31
 permalink: /mp/8F4reeiWGib8C7vde2d1hA/

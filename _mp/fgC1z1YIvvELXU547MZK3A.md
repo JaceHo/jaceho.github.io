@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "17 号线支线设站诉求分析 —— 海鶄落站发展潜力综合评估报告（含海白路站对比）"
 date: 2025-08-12
 permalink: /mp/fgC1z1YIvvELXU547MZK3A/

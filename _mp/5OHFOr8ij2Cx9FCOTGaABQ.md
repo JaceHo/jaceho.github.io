@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "《智谈局深度 | AI岗位暴增215%！同接一份任务，她准时下班你连熬3天？原来差在这门\"提示词手艺\"》"
 date: 2026-03-08
 permalink: /mp/5OHFOr8ij2Cx9FCOTGaABQ/

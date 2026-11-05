@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "3大技术共振点：医疗健康智能革命的投资逻辑与实践路径"
 date: 2025-12-22
 permalink: /mp/IJRINl2Yi8DkwcqMpNLKNw/

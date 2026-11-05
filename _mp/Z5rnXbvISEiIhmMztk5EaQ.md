@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "2035 定泗路站：客流与经济的 “未来拼图”—— 用生活逻辑拆解规划蓝图"
 date: 2025-08-05
 permalink: /mp/Z5rnXbvISEiIhmMztk5EaQ/

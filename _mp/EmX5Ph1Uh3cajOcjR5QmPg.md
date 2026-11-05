@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "2026 就业海啸？AI 巨头的底牌与普通人逃生路线！"
 date: 2026-02-21
 permalink: /mp/EmX5Ph1Uh3cajOcjR5QmPg/

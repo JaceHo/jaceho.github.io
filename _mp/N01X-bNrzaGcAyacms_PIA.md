@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "特朗普带着马斯克、库克、黄仁勋一起到北京：美国这次来谈的，到底是什么？"
 date: 2026-05-14
 permalink: /mp/N01X-bNrzaGcAyacms_PIA/

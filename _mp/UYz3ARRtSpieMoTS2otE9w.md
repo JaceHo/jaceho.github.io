@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "诺贝尔经济学奖得主斯蒂格利茨：美国关税政策的全球经济代价"
 date: 2025-09-10
 permalink: /mp/UYz3ARRtSpieMoTS2otE9w/

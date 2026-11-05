@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "Claude API 太贵了？用 Qwen3-Coder-Next、Gemma 4、Nemotron 2 组一套本地路由，把账单打下来"
 date: 2026-04-06
 permalink: /mp/vAEAoTUc5k6cGZORsOzflw/

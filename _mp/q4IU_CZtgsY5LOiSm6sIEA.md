@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "抗衰老 DNA 甲基化逆转机制深度解析：从生物黑客竞赛到 30 岁临界点的科学博弈"
 date: 2025-08-25
 permalink: /mp/q4IU_CZtgsY5LOiSm6sIEA/

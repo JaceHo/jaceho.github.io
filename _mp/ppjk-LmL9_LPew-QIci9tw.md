@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "彻底搞懂黄仁勋力推的 OpenClaw：28 万星背后，颠覆多 Agent 的六层架构"
 date: 2026-03-24
 permalink: /mp/ppjk-LmL9_LPew-QIci9tw/

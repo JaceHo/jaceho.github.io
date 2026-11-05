@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "彩虹-7隐身无人机首飞背后 中国如何打破全球技术垄断"
 date: 2025-12-21
 permalink: /mp/m0dr16ClOv271KZoHWt-Gw/

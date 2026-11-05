@@ -391,16 +391,48 @@ article.hentry:first-of-type{border-top:0}
   .hero-links a:not(.hero-cta)::after{display:none}
 }
 
-/* ---------- 公众号 archive ---------- */
-.mp-kicker{
+/* ---------- mirrored articles (公众号 / CSDN) ----------
+   Scoped to body.archive so none of this leaks onto the 2016 blog posts. */
+.arc-kicker{
   margin:0 0 6px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
   color:var(--mut) !important;font-weight:600;
 }
-.mp-src,.mp-back{
+.arc-src,.arc-back{
   margin:22px 0 0;font-size:13.5px;line-height:1.78;color:var(--faint) !important;
 }
-.mp-src a,.mp-back a{
+.arc-src a,.arc-back a{
   color:var(--mut) !important;text-decoration:none !important;
   border-bottom:1px solid var(--line);
 }
-.mp-src a:hover,.mp-back a:hover{color:var(--accent) !important;border-color:var(--accent)}
+.arc-src a:hover,.arc-back a:hover{color:var(--accent) !important;border-color:var(--accent)}
+
+.archive .entry-content h2,
+.archive .entry-content h3,
+.archive .entry-content h4{
+  margin:34px 0 10px;line-height:1.4;letter-spacing:-.01em;color:var(--ink) !important;
+}
+.archive .entry-content h2{font-size:21px}
+.archive .entry-content h3{font-size:17.5px}
+.archive .entry-content h4{font-size:15.5px}
+.archive .entry-content p{margin:0 0 16px;font-size:16.5px;line-height:1.85}
+.archive .entry-content ul,.archive .entry-content ol{margin:14px 0 18px;padding-left:24px}
+.archive .entry-content li{margin:7px 0;font-size:16px;line-height:1.8}
+.archive .entry-content figure{margin:24px 0}
+.archive .entry-content figure img{
+  display:block;width:100%;height:auto;border-radius:10px;
+  border:1px solid var(--line);background:var(--panel);
+}
+.archive .entry-content pre{
+  margin:20px 0;padding:14px 16px;overflow-x:auto;
+  background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;
+}
+.archive .entry-content pre code{
+  padding:0;background:none;color:var(--ink);font-size:13px;line-height:1.65;
+  white-space:pre;
+}
+.archive .entry-content .tbl{overflow-x:auto;margin:22px 0}
+.archive .entry-content table{border-collapse:collapse;font-size:14px;line-height:1.6}
+.archive .entry-content td{
+  border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;
+  font-variant-numeric:tabular-nums;
+}

@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "超越传统Transformer：Gemini 1.5 Pro如何用稀疏注意力、动态压缩和多粒度索引重塑长上下文理解"
 date: 2025-08-31
 permalink: /mp/dx1ZDfzOnn4D1dQzeQNqdQ/

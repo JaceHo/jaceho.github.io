@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "YANNs 强化学习：破解工业控制三大死结 —— 分段线性表示如何让 RL 在安全关键系统落地？"
 date: 2025-09-09
 permalink: /mp/EGmjxCgRb1sBhjcSvpc4Nw/

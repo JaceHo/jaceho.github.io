@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "从 \"代码掘金\" 到 \"流量变现\"：2025 程序员的职业困局与破局指南"
 date: 2025-09-21
 permalink: /mp/ekkHZXvyDiShr0Iwj1HAjA/

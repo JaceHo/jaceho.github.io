@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "2035 海鶄落站：从早高峰挤地铁到钱包里的经济账 —— 咱老百姓看得懂的客流与可行性分析​"
 date: 2025-08-05
 permalink: /mp/taZYBAMC41BN3_gDv-h2gg/

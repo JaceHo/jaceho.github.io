@@ -11,3 +11,12 @@ Gemfile.lock
 .idea/
 .jekyll-metadata
 jaceho.github.io.iml
+
+# Build artifacts (added by jaceho-site tooling)
+__pycache__/
+.publish-workspace/
+.build/
+.shots/
+.verify-src/
+dist/
+.master-src/

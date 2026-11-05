@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "当 Claude Code 开始忘事、乱搜、烧 token 时，个人开发者该先补哪一层？"
 date: 2026-05-17
 permalink: /mp/vxbeL4FUdK4h2B_T-nd2kg/

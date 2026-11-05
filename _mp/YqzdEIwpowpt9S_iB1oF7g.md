@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "2025 年全球创新趋势洞察与实践路径报告"
 date: 2025-08-14
 permalink: /mp/YqzdEIwpowpt9S_iB1oF7g/

@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "Kimi K2.5 Agent集群：一个人如何拥有3-5人团队的产出能力"
 date: 2026-03-30
 permalink: /mp/hsn-VeeR5Jc-dLLR1tSyuw/

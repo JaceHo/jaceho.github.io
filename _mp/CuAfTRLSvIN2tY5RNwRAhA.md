@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "40% 企业已偷偷部署 AI，正在替你上班，你却还在手动加班？"
 date: 2026-03-24
 permalink: /mp/CuAfTRLSvIN2tY5RNwRAhA/

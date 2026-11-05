@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "从 “三阶段注意力模式” 到 RaaS：大模型推理效率瓶颈的破局逻辑"
 date: 2025-08-20
 permalink: /mp/p12z4N1c9n4TNaplKGEF6Q/

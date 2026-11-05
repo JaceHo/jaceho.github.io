@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "看懂了 OpenClaw 架构却不会落地？这份工程指南帮你一次搞定"
 date: 2026-03-25
 permalink: /mp/rrLGMzpS5IQDnYH_YMGBBg/

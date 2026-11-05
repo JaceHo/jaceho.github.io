@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "AI赋能组织架构：塑造更高效、动态和协同的未来工作环境"
 date: 2023-10-06
 permalink: /mp/2zSQul4Y6jEjOypLlpiJcQ/

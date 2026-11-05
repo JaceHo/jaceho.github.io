@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "AI 算力与机器人协同发展：重塑智能制造的未来"
 date: 2025-08-08
 permalink: /mp/ud53OrL1MMvBZLLG--xZXg/

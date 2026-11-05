@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "嵌套学习：从静态架构到动态认知系统"
 date: 2025-12-13
 permalink: /mp/fvXiB1tnt283OHHDbVV3Lw/

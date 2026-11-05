@@ -1,0 +1,44 @@
+<!doctype html>
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"><!--<![endif]-->
+<head>
+{% include head.html %}
+</head>
+
+<body id="post" class="archive">
+
+{% include browser-upgrade.html %}
+{% include navigation.html %}
+
+<div id="main" role="main">
+  <article class="hentry">
+    <header class="header-title">
+      <div class="header-title-wrap">
+        <p class="arc-kicker">
+          {{ page.platform }}
+          {% if page.date %}· <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>{% endif %}
+          {% if page.reads %}· 阅读 {{ page.reads }}{% endif %}
+        </p>
+        <h1 class="entry-title">{{ page.title }}</h1>
+      </div><!-- /.header-title-wrap -->
+    </header>
+    <div class="entry-content">
+      {{ content }}
+      <p class="arc-src">
+        原文：<a href="{{ page.source }}" rel="noopener">{{ page.source | split: "//" | last | split: "/" | first }}</a>{% if page.words %} · {{ page.words }} 字{% endif %}。
+        这里是静态副本，平台改了、删了，这一份还在。
+      </p>
+      <p class="arc-back"><a href="{{ site.url }}{{ page.back }}">{{ page.back_label }}</a></p>
+    </div><!-- /.entry-content -->
+  </article>
+</div><!-- /#main -->
+
+<div class="footer-wrapper">
+  <footer role="contentinfo">
+    {% include footer.html %}
+  </footer>
+</div><!-- /.footer-wrapper -->
+
+{% include scripts.html %}
+
+</body>
+</html>

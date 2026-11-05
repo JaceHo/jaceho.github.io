@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "2025-2030全球创新趋势报告：三大共振主题引领未来科技革命"
 date: 2025-09-05
 permalink: /mp/Ow0VIYvGKmwcxEkmOuBtMQ/

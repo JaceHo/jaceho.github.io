@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "对话伯南克：解析2025年美国银行业危机"
 date: 2025-10-24
 permalink: /mp/WB17uEfBvfZpFjYZ7UfAqA/

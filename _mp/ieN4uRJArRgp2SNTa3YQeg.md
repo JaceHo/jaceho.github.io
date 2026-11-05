@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "SLA2——可学习路由与量化感知与训练驱动的稀疏‑线性注意力革命"
 date: 2026-02-18
 permalink: /mp/ieN4uRJArRgp2SNTa3YQeg/

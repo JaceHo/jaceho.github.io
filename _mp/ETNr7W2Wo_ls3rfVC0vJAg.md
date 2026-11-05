@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "算力筑基・机器人起舞・基因编辑突破：中国前沿科技的共振点与产业化路径"
 date: 2025-08-11
 permalink: /mp/ETNr7W2Wo_ls3rfVC0vJAg/

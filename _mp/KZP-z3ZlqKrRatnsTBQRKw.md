@@ -1,5 +1,8 @@
 ---
-layout: mp
+layout: archive
+platform: "公众号「智谈局」"
+back: "/mp/"
+back_label: "← 公众号全部 32 篇"
 title: "红果短剧把交易塞进暂停键：抖音电商618真正想换的，不只是补贴"
 date: 2026-05-15
 permalink: /mp/KZP-z3ZlqKrRatnsTBQRKw/
