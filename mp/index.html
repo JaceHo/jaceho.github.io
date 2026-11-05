@@ -1,0 +1,43 @@
+---
+layout: post-index
+title: 公众号「智谈局」
+description: "2023 — 2026，32 篇存档。平台会删文，截图会过期，这里留一份纯文本的副本。"
+comments: false
+# The hero below carries its own h1; without this the layout would print a second
+# one above it (and the page would have two h1s).
+show_header: false
+---
+
+<section class="hero">
+  <p class="hero-kicker">公众号 · 2023 — 2026</p>
+  <h1>在微信里写的那些。<span class="caret" aria-hidden="true"></span></h1>
+  <p class="hero-lede">
+    2023 年 10 月到 2026 年 5 月，发了 {{ site.mp | size }} 篇能留下正文的。
+    微信的原文地址随时会失效——这三年里已经有 6 篇被平台删除——所以把正文搬到这边存一份，
+    纯文本，不依赖任何接口。
+  </p>
+  <p class="hero-links">
+    <a class="hero-cta" href="#list">看目录</a>
+    <a href="{{ site.url }}/posts/">博客旧文</a>
+    <a href="{{ site.url }}/me/writing.html">全部平台</a>
+  </p>
+</section>
+
+<section class="sec" id="list">
+  <h2 class="sec-head">按时间倒序</h2>
+  <ul class="picks">
+    {%- assign rows = site.mp | sort: "date" | reverse -%}
+    {%- for d in rows %}
+    <li><a href="{{ site.url }}{{ d.url }}">
+      <b class="pick-title">{{ d.title }}</b>
+      <em class="pick-gist">{{ d.date | date: "%Y-%m-%d" }}{% if d.reads %} · 阅读 {{ d.reads }}{% endif %}{% if d.paragraphs %} · {{ d.paragraphs }} 段{% endif %}</em>
+    </a></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="sec">
+  <h2 class="sec-head">关于这份副本</h2>
+  <div class="now"><p>正文是用浏览器逐篇读完抓下来的，段落按句末切分还原，没有改动文字。原图没有一起存，需要看排版和配图还是得去原文。</p></div>
+  <p class="more"><a href="{{ site.url }}/me/writing.html">→ 跨平台文章总目（博客 61 · 公众号 46 · CSDN 10 · 简书 8）</a></p>
+</section>

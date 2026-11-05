@@ -12,7 +12,7 @@
 {% include browser-upgrade.html %}
 {% include navigation.html %}
 
-{% if page.title %}
+{% if page.title and page.show_header != false %}
 <div class="entry-header">
   {% if page.image.credit %}<div class="image-credit">Image source: <a href="{{ page.image.creditlink }}">{{ page.image.credit }}</a></div><!-- /.image-credit -->{% endif %}
   {% if page.image.feature %}

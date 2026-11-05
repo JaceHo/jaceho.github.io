@@ -390,3 +390,17 @@ article.hentry:first-of-type{border-top:0}
   .picks a:hover,.hero-links a.hero-cta:hover{transform:none}
   .hero-links a:not(.hero-cta)::after{display:none}
 }
+
+/* ---------- 公众号 archive ---------- */
+.mp-kicker{
+  margin:0 0 6px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--mut) !important;font-weight:600;
+}
+.mp-src,.mp-back{
+  margin:22px 0 0;font-size:13.5px;line-height:1.78;color:var(--faint) !important;
+}
+.mp-src a,.mp-back a{
+  color:var(--mut) !important;text-decoration:none !important;
+  border-bottom:1px solid var(--line);
+}
+.mp-src a:hover,.mp-back a:hover{color:var(--accent) !important;border-color:var(--accent)}

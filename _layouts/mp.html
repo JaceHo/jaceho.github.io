@@ -1,0 +1,44 @@
+<!doctype html>
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"><!--<![endif]-->
+<head>
+{% include head.html %}
+</head>
+
+<body id="post">
+
+{% include browser-upgrade.html %}
+{% include navigation.html %}
+
+<div id="main" role="main">
+  <article class="hentry">
+    <header class="header-title">
+      <div class="header-title-wrap">
+        <p class="mp-kicker">
+          公众号「智谈局」 ·
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+          {% if page.reads %}· 阅读 {{ page.reads }}{% endif %}
+        </p>
+        <h1 class="entry-title">{{ page.title }}</h1>
+      </div><!-- /.header-title-wrap -->
+    </header>
+    <div class="entry-content">
+      {{ content }}
+      <p class="mp-src">
+        原文发表于公众号「智谈局」：<a href="{{ page.source }}" rel="noopener">mp.weixin.qq.com</a>{% if page.words %} · {{ page.words }} 字{% endif %}。
+        这里是静态副本，平台改了、删了，这一份还在。
+      </p>
+      <p class="mp-back"><a href="{{ site.url }}/mp/">← 公众号全部 {{ site.mp | size }} 篇</a></p>
+    </div><!-- /.entry-content -->
+  </article>
+</div><!-- /#main -->
+
+<div class="footer-wrapper">
+  <footer role="contentinfo">
+    {% include footer.html %}
+  </footer>
+</div><!-- /.footer-wrapper -->
+
+{% include scripts.html %}
+
+</body>
+</html>
