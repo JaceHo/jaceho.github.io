@@ -1,47 +1,106 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#0f1113" media="(prefers-color-scheme:dark)">
-<meta name="description" content="Jace Ho：写作者，Android 与跨平台工程师。文章、作品与合作方式。">
+<meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0d1212" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Jace Ho 的代表案例、工作经历与公开项目：AI 应用、健康 Agent 评测、拉美出海、Android 性能与跨平台交付。">
+<meta name="author" content="Jace Ho">
+<meta property="og:title" content="经历与作品 · Jace Ho">
+<meta property="og:description" content="Jace Ho 的代表案例、工作经历与公开项目：AI 应用、健康 Agent 评测、拉美出海、Android 性能与跨平台交付。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaceho.github.io/me/work.html">
+<meta property="og:image" content="https://jaceho.github.io/me/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="经历与作品 · Jace Ho">
+<meta name="twitter:description" content="Jace Ho 的代表案例、工作经历与公开项目：AI 应用、健康 Agent 评测、拉美出海、Android 性能与跨平台交付。">
+<meta name="twitter:image" content="https://jaceho.github.io/me/og-card.png">
 <title>经历与作品 · Jace Ho</title>
-<link rel="stylesheet" href="style.css"></head>
-<body>
-<header><div class="wrap"><a class="brand" href="index.html">Jace Ho</a>
-<nav><a href="index.html">首页</a><a href="writing.html">文章</a><a href="work.html" class=on>经历与作品</a><a href="contact.html">合作</a></nav></div></header>
-<main class="wrap">
+<link rel="canonical" href="https://jaceho.github.io/me/work.html">
 
-<h1>经历与作品</h1>
-<p class="sub">先造东西，再写怎么用。下面是这些年做过的产品、开源项目与自研底座。</p>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jace Ho", "jobTitle": "Android / AI Application Engineer", "url": "https://jaceho.github.io/me/", "email": "kimiscircle@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Beijing", "addressCountry": "CN"}, "sameAs": ["https://github.com/JaceHo", "https://www.linkedin.com/in/jayceeho/", "https://twitter.com/jace_ho"], "knowsAbout": ["Android", "Kotlin", "Flutter", "AI applications", "AI agents", "RAG", "evaluation", "quantitative research"]}</script>
+</head>
+<body class="page-work">
+<a class="skip-link" href="#main">跳到正文</a>
+<header><div class="wrap header-inner">
+<a class="brand" href="index.html" aria-label="Jace Ho home">JACE<span>/</span>HO</a>
+<nav aria-label="主导航"><a href="index.html">首页</a><a href="writing.html">文章</a><a href="work.html" class=on aria-current=page>经历与作品</a><a href="contact.html">合作</a><a class="lang-switch" href="en.html" hreflang="en">EN</a></nav>
+</div></header>
+<main id="main" class="wrap">
 
-<h2>时间线</h2>
-<table>
-<tr><th>时间</th><th>做了什么</th></tr>
-<tr><td class="n">2011 — 2013</td><td>技术 + 随笔双语写作高峰，五年里 57 篇落在这三年</td></tr><tr><td class="n">2016</td><td>转向 Android 深度工程：WebView / hprof / 图片 / 线程进程 / ML 回归</td></tr><tr><td class="n">2019-09</td><td>第一个上架产品《服务无忧 iOS》；同月起在 CSDN、简书密集发文</td></tr><tr><td class="n">2020</td><td>企业交付期：服务无忧 Android、smartbpo</td></tr><tr><td class="n">2022</td><td>网文与短剧出海：先锋服务、InsNovel、WeStory</td></tr><tr><td class="n">2023-10</td><td>公众号「智谈局」开号</td></tr><tr><td class="n">2025</td><td>量化与工具化：fincron、techgen、three_men（AlphaZero）、PhysiQ</td></tr><tr><td class="n">2026</td><td>Agent 基建密集期：AgentMem、CtrlNect、ios2and、DeepResearchAgent；产品端 7 个新包</td></tr>
-</table>
+<header class="page-intro">
+  <p class="eyebrow">WORK / EVIDENCE OVER ADJECTIVES</p>
+  <h1>经历与作品</h1>
+  <p class="lede">做过移动端、跨平台、服务端协作和 AI 工程。下面优先放可回源的项目、数字与职责，不把参与过的产品都写成“独立作品”。</p>
+</header>
 
-<h2>上架产品 · 16 个</h2>
-<p class="sub">从企业服务到网文出海，再到 AI 图像与女性向。全部走过 Google Play / App Store 的上架流程。</p>
-<table>
-<tr><th>#</th><th>产品</th><th>平台</th><th>上线</th></tr>
-<tr><td class="n">1</td><td>服务无忧</td><td>iOS</td><td class="n">2019-09-26</td></tr><tr><td class="n">2</td><td>服务无忧smartbpo</td><td>Android</td><td class="n">2020-01-14</td></tr><tr><td class="n">3</td><td>服务无忧</td><td>Android</td><td class="n">2020-04-23</td></tr><tr><td class="n">4</td><td>先锋服务</td><td>Android</td><td class="n">2022-04-24</td></tr><tr><td class="n">5</td><td>InsNovel Lite</td><td>Android</td><td class="n">2022-10-08</td></tr><tr><td class="n">6</td><td>WeStory</td><td>Android</td><td class="n">2022-11-18</td></tr><tr><td class="n">7</td><td>InsNovel</td><td>Android</td><td class="n">2022-11-18</td></tr><tr><td class="n">8</td><td>StyleBoost</td><td>Android</td><td class="n">2026-02-05</td></tr><tr><td class="n">9</td><td>Nova Girl</td><td>Android</td><td class="n">2026-04-07</td></tr><tr><td class="n">10</td><td>Nova Girl Pro</td><td>Android</td><td class="n">2026-05-26</td></tr><tr><td class="n">11</td><td>Amspire</td><td>Android</td><td class="n">2026-09-04</td></tr><tr><td class="n">12</td><td>Nova Girl Plus</td><td>Android</td><td class="n">2026-09-18</td></tr><tr><td class="n">13</td><td>Lumi</td><td>Android</td><td class="n">2026-09-22</td></tr><tr><td class="n">14</td><td>Lumi</td><td>Android</td><td class="n">2026-10-14</td></tr><tr><td class="n">15</td><td>Novi</td><td>Android</td><td class="n">2026-10-15</td></tr><tr><td class="n">16</td><td>Amora</td><td>Android</td><td class="n">2026-10-26</td></tr>
-</table>
+<dl class="factbar" aria-label="事实摘要"><div><dt>工程经验</dt><dd>11 年</dd></div><div><dt>2026 AI 辅助应用</dt><dd>7+</dd></div><div><dt>蒲公英包记录</dt><dd>16 条</dd></div><div><dt>公开非 fork 仓库</dt><dd>20</dd></div></dl>
 
-<h2>开源项目 · 19 个</h2>
-<div class="workgrid">
-<a class="work" href="https://github.com/JaceHo/AgentMem"><b>AgentMem</b><span>Local persistent memory for any AI agent — MCP · LangChain · LangGraph · CrewAI · AutoGen · Claude API. SimpleMem SOTA</span><em>2026-10-02</em></a><a class="work" href="https://github.com/JaceHo/CtrlNect"><b>CtrlNect</b><span>Self-hosted web UI for autonomous AI coding agents — multi-session, real-time streaming, cron scheduler, service manag</span><em>2026-03-08</em></a><a class="work" href="https://github.com/JaceHo/ios2and"><b>ios2and</b><span>Discover Android gold mines hidden in the iOS App Store - automated pipeline to find iOS apps with no Android equivale</span><em>2026-02-11</em></a><a class="work" href="https://github.com/JaceHo/techgen"><b>techgen</b><span>TechGen is a powerful Python library for generating technical diagrams, architecture charts, algorithm flowcharts, and</span><em>2025-10-09</em></a><a class="work" href="https://github.com/JaceHo/fincron"><b>fincron</b><span>—</span><em>2025-10-08</em></a><a class="work" href="https://github.com/JaceHo/three_men"><b>three_men</b><span> 成三棋 (Three Men&#x27;s Morris) for AlphaZero</span><em>2025-03-28</em></a><a class="work" href="https://github.com/JaceHo/PhysiQ"><b>PhysiQ</b><span>PhysiQ</span><em>2025-02-08</em></a><a class="work" href="https://github.com/JaceHo/ktpy"><b>ktpy</b><span>Kotlin script for Python module management</span><em>2024-04-11</em></a><a class="work" href="https://github.com/JaceHo/vps-ssh-iptables"><b>vps-ssh-iptables</b><span>iptables firewall rules script and ssh config  for common use(eg. vps)</span><em>2021-04-11</em></a><a class="work" href="https://github.com/JaceHo/brainy"><b>brainy</b><span>importing mindmaps(not only trees) to thebrain  and exporting them to dgraph database for machine learning purpose</span><em>2019-11-11</em></a><a class="work" href="https://github.com/JaceHo/jaceho.github.io"><b>jaceho.github.io</b><span>2011—2016 那 62 篇文章的源码（本站的来路）</span><em>2019-09-22</em></a><a class="work" href="https://github.com/JaceHo/android-frameworks-support"><b>android-frameworks-support</b><span>—</span><em>2019-08-29</em></a><a class="work" href="https://github.com/JaceHo/jupyter-note"><b>jupyter-note</b><span>notes on jupyter</span><em>2019-06-04</em></a><a class="work" href="https://github.com/JaceHo/keepalive"><b>keepalive</b><span>Keep your android app alive in all possible ways!</span><em>2018-01-21</em></a><a class="work" href="https://github.com/JaceHo/abs-android"><b>abs-android</b><span>A rapid android app development framework comes finally, with all necessary components abstracted Edit</span><em>2017-06-09</em></a><a class="work" href="https://github.com/JaceHo/mufield.com"><b>mufield.com</b><span>music field web project for music socializing with mqtt,fdfs,celery and drf in it</span><em>2017-02-05</em></a><a class="work" href="https://github.com/JaceHo/anjukemax"><b>anjukemax</b><span>personal</span><em>2016-07-15</em></a><a class="work" href="https://github.com/JaceHo/WindowsPreloader"><b>WindowsPreloader</b><span>Windows 8 like loading animation for Android.</span><em>2016-05-21</em></a><a class="work" href="https://github.com/JaceHo/google-codejam-java-template"><b>google-codejam-java-template</b><span>google codejam template java made sample</span><em>2014-08-31</em></a>
-</div>
+<section class="section" id="cases">
+  <div class="section-head"><h2>重点案例</h2></div>
+  <article class="case-detail">
+    <div class="case-detail-head"><span>01 / AGENT EVAL</span><h3>QuantHealth：把 Agent 当作策略回测来验收</h3><a href="https://github.com/JaceHo/quanthealth-agent" target="_blank" rel="noopener noreferrer">公开仓库 ↗</a></div>
+    <dl class="case-rows">
+      <div><dt>问题</dt><dd>很多 Agent demo 停在“调用了工具”，无法回答改动后成功率是否退化、引用是否可靠。</dd></div>
+      <div><dt>做法</dt><dd>手写单 Agent 编排，接入 19 个注册工具与 Markdown KB RAG；保留完整 Trace，支持失败案例回放。</dd></div>
+      <div><dt>证据</dt><dd>2026-11-14/15 的 50 条固定用例基线：task_success、citation_ok、tool_ok 均为 1.0；失败时补工具和知识库，不调评分阈值。</dd></div>
+      <div><dt>边界</dt><dd>这是固定测试集上的工程与引用指标，不是临床有效性、用户留存或收入证明。</dd></div>
+    </dl>
+  </article>
+  <article class="case-detail" id="ai-apps">
+    <div class="case-detail-head"><span>02 / AI PRODUCT</span><h3>AI 辅助应用矩阵：多条产品线并行交付</h3></div>
+    <dl class="case-rows">
+      <div><dt>职责</dt><dd>在快乐格子负责 AI 生成式应用的工程链路与 chatapp Novi，把模型能力接成可安装、可迭代的产品。</dd></div>
+      <div><dt>交付</dt><dd>2026 年累计 7+ 款 Android 应用，覆盖 AI 聊天、图像与工具类；Novi 曾在 5 天内完成 8 个构建版本。</dd></div>
+      <div><dt>边界</dt><dd>DAU、留存、收入和已核验的公开商店链接暂缺，因此这里不写“爆款”“增长”或具体下载量。蒲公英记录只代表内测/分发构建。</dd></div>
+    </dl>
+  </article>
+  <article class="case-detail">
+    <div class="case-detail-head"><span>03 / GLOBAL MOBILE</span><h3>拉美三国：一套插件，适配三个市场</h3></div>
+    <dl class="case-rows">
+      <div><dt>问题</dt><dd>三个国家的小贷应用需要多语言、设备信息、OCR、安全加密与持续发布，重复实现成本高。</dd></div>
+      <div><dt>做法</dt><dd>Flutter + React Native + Kotlin 原生混合；封装 Native Plugin，完成 AES + RSA、iOS 权限适配、Jenkins 与阿里云 OSS 发布。</dd></div>
+      <div><dt>结果</dt><dd>简历记录：上线周期缩短 30%，注册转化提升 18%，插件复用减少约 40% 重复开发。</dd></div>
+    </dl>
+  </article>
+</section>
 
-<h2>自研底座</h2>
-<p>一台本机跑着自研的 agent 运行底座：模型网关、工具中枢、定时与长任务执行、跨会话记忆、编排层、运维控制台，
-外加一个每 30 秒自检的 watchdog —— 它除了探端口，还探<strong>构建新鲜度</strong>：
-代码改了、进程还在跑旧构建，是最贵的一类「看起来正常」。</p>
-<p>这套东西没有开源全部，可公开的两块是
-<a href="https://github.com/JaceHo/AgentMem">AgentMem</a>（本地持久记忆，MCP / LangChain / LangGraph / CrewAI / AutoGen）
-与 <a href="https://github.com/JaceHo/CtrlNect">CtrlNect</a>（自托管的多会话 agent 控制台）。</p>
-<p><small>另有若干私有仓库（量化研究镜像、产品源码、内部工具），名称不在这里公开。</small></p>
+<section class="section" id="experience">
+  <div class="section-head"><h2>工作经历</h2><span class="section-note">2015—2026</span></div>
+  <div class="table-scroll"><table class="experience-table">
+    <thead><tr><th scope="col">时间</th><th scope="col">职责与可核验结果</th></tr></thead>
+    <tbody><tr><td class="n">2015—2019</td><td><strong>联想 · Android 工程师</strong><br>服务无忧平台 App，支撑全国 5000+ 工程师；混合开发覆盖维修流程。简历记录：可用性 99.9%，响应 2h→1h，满意度 92%。</td></tr><tr><td class="n">2019—2021</td><td><strong>爱镖体育 · Android 工程师</strong><br>嵌入式飞镖机、游戏 UI 与视频对战；WebRTC 约 200ms，TensorFlow Lite 体感识别。覆盖 68 城 / 200+ 场所，硬件故障率 &lt;1%。</td></tr><tr><td class="n">2021—2023</td><td><strong>指行天下 · Android 工程师</strong><br>欧美英文付费小说与答题产品；拆分阅读、支付、广告和用户中心，做启动预加载、缓存、Play Billing、AdMob 与 Firebase。</td></tr><tr><td class="n">2023—2024</td><td><strong>数据分析进修 + Android 个人项目</strong><br>系统补 Python、SQL、数据建模；期间未在职，同时维护移动端原型与 demo。</td></tr><tr><td class="n">2024—2025</td><td><strong>惠信投资咨询 · Android / 跨平台</strong><br>拉美 3 国小贷产品；Flutter / RN / Kotlin、Native Plugin、AES + RSA、多语言与 Jenkins + OSS 发布。</td></tr><tr><td class="n">2025—至今</td><td><strong>快乐格子 · Android 工程师</strong><br>AI 生成式应用工程链路与 Novi；2026 年交付 7+ 款聊天、图像与工具类 Android 应用。</td></tr><tr><td class="n">2026</td><td><strong>公开 Agent 作品</strong><br>QuantHealth Agent：19 个工具、RAG 引用、Trace 回放与 50 条冻结黄金用例；公开仓库可复跑。</td></tr></tbody>
+  </table></div>
+</section>
+
+<section class="section" id="distribution">
+  <div class="section-head"><h2>产品与分发记录</h2><span class="section-note">16 条</span></div>
+  <p class="sub" id="evidence-note"><strong>口径：</strong>以下来自 2026-10-26 蒲公英管理中心的包记录，含同名产品的不同日期/版本，<strong>不等于 16 个不同产品，也不等于 16 次公开商店上架</strong>。2026-11-25 后未重新登录核对。</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th scope="col">#</th><th scope="col">产品 / 包名记录</th><th scope="col">平台</th><th scope="col">记录日期</th></tr></thead>
+    <tbody><tr><td class="n">1</td><td>Amora</td><td>Android</td><td class="n">2026-10-26</td></tr><tr><td class="n">2</td><td>Novi</td><td>Android</td><td class="n">2026-10-15</td></tr><tr><td class="n">3</td><td>Lumi</td><td>Android</td><td class="n">2026-10-14</td></tr><tr><td class="n">4</td><td>Lumi</td><td>Android</td><td class="n">2026-09-22</td></tr><tr><td class="n">5</td><td>Nova Girl Plus</td><td>Android</td><td class="n">2026-09-18</td></tr><tr><td class="n">6</td><td>Amspire</td><td>Android</td><td class="n">2026-09-04</td></tr><tr><td class="n">7</td><td>Nova Girl Pro</td><td>Android</td><td class="n">2026-05-26</td></tr><tr><td class="n">8</td><td>Nova Girl</td><td>Android</td><td class="n">2026-04-07</td></tr><tr><td class="n">9</td><td>StyleBoost</td><td>Android</td><td class="n">2026-02-05</td></tr><tr><td class="n">10</td><td>WeStory</td><td>Android</td><td class="n">2022-11-18</td></tr><tr><td class="n">11</td><td>InsNovel</td><td>Android</td><td class="n">2022-11-18</td></tr><tr><td class="n">12</td><td>InsNovel Lite</td><td>Android</td><td class="n">2022-10-08</td></tr><tr><td class="n">13</td><td>先锋服务</td><td>Android</td><td class="n">2022-04-24</td></tr><tr><td class="n">14</td><td>服务无忧</td><td>Android</td><td class="n">2020-04-23</td></tr><tr><td class="n">15</td><td>服务无忧smartbpo</td><td>Android</td><td class="n">2020-01-14</td></tr><tr><td class="n">16</td><td>服务无忧</td><td>iOS</td><td class="n">2019-09-26</td></tr></tbody>
+  </table></div>
+</section>
+
+<section class="section" id="open-source">
+  <div class="section-head"><h2>公开项目</h2><a href="https://github.com/JaceHo" target="_blank" rel="noopener noreferrer">GitHub / JaceHo ↗</a></div>
+  <p class="sub">只列公开非 fork 仓库；描述优先说明它解决什么问题。私有产品、量化研究镜像和内部服务不在此列。</p>
+  <div class="repo-grid"><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/quanthealth-agent" target="_blank" rel="noopener noreferrer">quanthealth-agent</a></h3><p>可复现的健康 Agent 内核：多工具、RAG 引用、Trace 回放与 50 条黄金用例评测。</p><div class="taglist"><span>Python</span><span>Agent</span><span>Eval</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/AgentMem" target="_blank" rel="noopener noreferrer">AgentMem</a></h3><p>给 AI agent 用的本地持久记忆，支持 MCP 与多种主流 agent 框架。</p><div class="taglist"><span>MCP</span><span>Memory</span><span>Local-first</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/CtrlNect" target="_blank" rel="noopener noreferrer">CtrlNect</a></h3><p>自托管的多会话 AI 编码控制台：实时输出、定时任务与服务管理。</p><div class="taglist"><span>TypeScript</span><span>Agent</span><span>Self-hosted</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/ios2and" target="_blank" rel="noopener noreferrer">ios2and</a></h3><p>从 iOS App Store 发现尚无 Android 版本的需求信号，再做 Reddit 验证与 MVP 蓝图。</p><div class="taglist"><span>Python</span><span>Discovery</span><span>Automation</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/techgen" target="_blank" rel="noopener noreferrer">techgen</a></h3><p>用 Python 生成技术架构图、算法流程图和工程示意图。</p><div class="taglist"><span>Python</span><span>Diagrams</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/three_men" target="_blank" rel="noopener noreferrer">three_men</a></h3><p>用 AlphaZero 方法实现成三棋，包含训练与对弈。</p><div class="taglist"><span>Python</span><span>RL</span><span>AlphaZero</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/fincron" target="_blank" rel="noopener noreferrer">fincron</a></h3><p>公开代码仓库；项目说明待补。</p><div class="taglist"><span>Quant</span></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/PhysiQ" target="_blank" rel="noopener noreferrer">PhysiQ</a></h3><p>PhysiQ</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/ktpy" target="_blank" rel="noopener noreferrer">ktpy</a></h3><p>Kotlin script for Python module management</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/vps-ssh-iptables" target="_blank" rel="noopener noreferrer">vps-ssh-iptables</a></h3><p>iptables firewall rules script and ssh config  for common use(eg. vps)</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/brainy" target="_blank" rel="noopener noreferrer">brainy</a></h3><p>importing mindmaps(not only trees) to thebrain  and exporting them to dgraph database for machine learning purpose</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/jaceho.github.io" target="_blank" rel="noopener noreferrer">jaceho.github.io</a></h3><p>公开代码仓库；说明待补。</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/android-frameworks-support" target="_blank" rel="noopener noreferrer">android-frameworks-support</a></h3><p>公开代码仓库；说明待补。</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/jupyter-note" target="_blank" rel="noopener noreferrer">jupyter-note</a></h3><p>notes on jupyter</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/keepalive" target="_blank" rel="noopener noreferrer">keepalive</a></h3><p>Keep your android app alive in all possible ways!</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/abs-android" target="_blank" rel="noopener noreferrer">abs-android</a></h3><p>A rapid android app development framework comes finally, with all necessary components abstracted Edit</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/mufield.com" target="_blank" rel="noopener noreferrer">mufield.com</a></h3><p>music field web project for music socializing with mqtt,fdfs,celery and drf in it</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/anjukemax" target="_blank" rel="noopener noreferrer">anjukemax</a></h3><p>personal</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/WindowsPreloader" target="_blank" rel="noopener noreferrer">WindowsPreloader</a></h3><p>Windows 8 like loading animation for Android.</p><div class="taglist"></div></article><article class="repo-card"><div class="card-meta">OPEN SOURCE</div><h3><a href="https://github.com/JaceHo/google-codejam-java-template" target="_blank" rel="noopener noreferrer">google-codejam-java-template</a></h3><p>google codejam template java made sample</p><div class="taglist"></div></article></div>
+</section>
+
+<div class="note"><strong>数字来源：</strong>公开 GitHub 仓库、本人 2026-11 简历、2026-10 蒲公英与文章档案。工作结果数字来自简历记录，尚未逐家公司附后台截图；量化实盘收益、App 留存与收入没有核实，因此不写。</div>
 
 </main>
-<footer><div class="wrap"><span></span><span><a href="mailto:kimiscircle@gmail.com">kimiscircle@gmail.com</a></span></div></footer>
+<footer><div class="wrap footer-inner">
+<span>© 2026 Jace Ho · 更新 2026-12-07</span>
+<span><a href="mailto:kimiscircle@gmail.com">kimiscircle@gmail.com</a> · <a href="https://github.com/JaceHo" rel="me noopener">GitHub</a></span>
+</div></footer>
 </body></html>
